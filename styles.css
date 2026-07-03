@@ -1,0 +1,77 @@
+h1 {
+    color:aqua;
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+}
+/* styles.css */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fbf9fd;
+    background-image: url(https://images.unsplash.com/photo-1534351450181-ea9f78427fe8?w=1920);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+h2 {
+    color: blue;
+    text-align: left;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+.highlight {
+    color: red;
+    font-weight: bold;
+}
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li::before {
+    font-family: "Font Awesome 6 Free";
+    content: "\f00c";  /* Checkmark icon */
+    font-weight: 900;
+    color: #4CAF50;
+    margin-right: 10px;
+}
+ul {
+    padding-left: 40px;     /* Space for bullets */
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+ul li {
+    margin-bottom: 8px;     /* Space between items */
+    padding: 5px 10px;
+    color: #2ac432;
+}
+table, th, td {
+  border: 1px solid green;
+}
+th, td {
+  padding: 10px;
+}
+table {
+  width: auto;
+}
+td {
+  text-align: center;
+}
+th{
+    text-align: center;
+}
+tr:hover {background-color: coral;}
+th {
+  background-color: #04AA6D;
+  color: white;
+}
+div.tablecontainer {
+  overflow-x: auto;
+}
